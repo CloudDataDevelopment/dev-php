@@ -1,0 +1,14 @@
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 2
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 2
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 2
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(templates/header.php): failed to open stream: No such file or directory in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 3
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(templates/header.php): failed to open stream: No such file or directory in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 3
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(): Failed opening 'templates/header.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 3
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(templates/footer.php): failed to open stream: No such file or directory in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 99
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(templates/footer.php): failed to open stream: No such file or directory in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 99
+[14-Nov-2025 20:01:20 UTC] PHP Warning:  include(): Failed opening 'templates/footer.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 99
+[14-Nov-2025 20:09:58 UTC] PHP Notice:  Undefined variable: titulo_i_s in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 25
+[14-Nov-2025 20:09:58 UTC] PHP Notice:  Undefined variable: username in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 67
+[14-Nov-2025 20:09:58 UTC] PHP Notice:  Undefined variable: btn_i_s in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 80
+[14-Nov-2025 20:09:58 UTC] PHP Notice:  Undefined variable: forgot_p in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 84
+[14-Nov-2025 20:09:58 UTC] PHP Notice:  Undefined variable: create_a in /home/clouddatacancun/desarrollo.clouddatacancun.com/usr-dev/dev/login.php on line 85

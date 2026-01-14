@@ -1,0 +1,308 @@
+[09-Dec-2025 22:28:52 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/vazgotravel/public_html/system/dev/reports/conexion.php on line 11
+[09-Dec-2025 22:28:52 UTC] PHP Warning:  mysqli_escape_string(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 22:28:52 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 19
+[09-Dec-2025 22:28:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 20
+[09-Dec-2025 22:30:21 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/vazgotravel/public_html/system/dev/reports/conexion.php on line 11
+[09-Dec-2025 22:30:21 UTC] PHP Warning:  mysqli_escape_string(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 22:30:21 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 19
+[09-Dec-2025 22:30:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 20
+[09-Dec-2025 22:36:49 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/vazgotravel/public_html/system/dev/reports/conexion.php on line 11
+[09-Dec-2025 22:36:49 UTC] PHP Warning:  mysqli_escape_string(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 22:36:49 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 19
+[09-Dec-2025 22:36:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 20
+[09-Dec-2025 22:57:19 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/vazgotravel/public_html/system/dev/reports/conexion.php on line 11
+[09-Dec-2025 22:57:19 UTC] PHP Warning:  mysqli_escape_string(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 22:57:19 UTC] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 19
+[09-Dec-2025 22:57:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 20
+[09-Dec-2025 22:59:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 20
+[09-Dec-2025 23:05:26 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:29) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(74): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:07:17 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:31) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(77): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:08:11 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:31) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(77): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:08:16 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:31) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(77): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:09:32 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:31) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(77): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:10:32 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:31) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(77): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:20:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:41
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 41
+[09-Dec-2025 23:22:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:41
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 41
+[09-Dec-2025 23:22:24 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:41
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 41
+[09-Dec-2025 23:25:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:25:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:25:38 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:25:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:25:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:25:38 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:25:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO) in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:19
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(19): PDO->__construct('mysql:host=;dbn...', NULL, NULL, NULL)
+#1 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 19
+[09-Dec-2025 23:26:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::fetchAll() in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 52
+[09-Dec-2025 23:27:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::fetchAll() in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 52
+[09-Dec-2025 23:27:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::fetchAll() in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 52
+[09-Dec-2025 23:28:53 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:28:53 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:28:53 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:28:53 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:28:53 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:28:53 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:28:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO) in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:19
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(19): PDO->__construct('mysql:host=;dbn...', NULL, NULL, NULL)
+#1 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 19
+[09-Dec-2025 23:29:07 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:29:07 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:29:07 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:29:07 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:29:07 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:29:07 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:29:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO) in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:19
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(19): PDO->__construct('mysql:host=;dbn...', NULL, NULL, NULL)
+#1 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 19
+[09-Dec-2025 23:30:31 UTC] PHP Warning:  require(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:30:31 UTC] PHP Warning:  require(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:30:31 UTC] PHP Fatal error:  require(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:30:38 UTC] PHP Warning:  require(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:30:38 UTC] PHP Warning:  require(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:30:38 UTC] PHP Fatal error:  require(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:31:52 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:31:52 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:31:52 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:31:52 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:31:52 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:31:52 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:31:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO) in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:26
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(26): PDO->__construct('mysql:host=;dbn...', NULL, NULL, NULL)
+#1 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 26
+[09-Dec-2025 23:31:59 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:31:59 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:31:59 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:31:59 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:31:59 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:31:59 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:31:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO) in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:26
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(26): PDO->__construct('mysql:host=;dbn...', NULL, NULL, NULL)
+#1 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 26
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 110
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 110
+[09-Dec-2025 23:35:27 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 110
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:37:09 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:37:09 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:68) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(113): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:37:19 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:37:19 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:68) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(113): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(): Failed opening 'funciones.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 13
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(config.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 16
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:38:38 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:38:38 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:68) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(113): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:39:57 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:39:57 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:39:57 UTC] PHP Warning:  include(): Failed opening 'funciones.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:39:57 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:39:57 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:39:57 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:40:50 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:40:50 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:40:50 UTC] PHP Warning:  include(): Failed opening 'funciones.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:40:50 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:40:50 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:40:50 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:40:50 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:112) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(115): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:40:59 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:40:59 UTC] PHP Warning:  include(funciones.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:40:59 UTC] PHP Warning:  include(): Failed opening 'funciones.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 2
+[09-Dec-2025 23:40:59 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:40:59 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:40:59 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:40:59 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:112) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(115): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:42:48 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:42:48 UTC] PHP Warning:  include(templates/tittles_text.php): failed to open stream: No such file or directory in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:42:48 UTC] PHP Warning:  include(): Failed opening 'templates/tittles_text.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 111
+[09-Dec-2025 23:42:48 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:112) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(115): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[09-Dec-2025 23:43:57 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:112) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(115): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[10-Dec-2025 02:46:56 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:112) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(115): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[10-Dec-2025 02:48:12 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:109) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(112): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[10-Dec-2025 02:55:21 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:110) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(113): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[10-Dec-2025 02:56:31 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Some data has already been output, can't send PDF file (output started at /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:110) in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php:273
+Stack trace:
+#0 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1046): FPDF->Error('Some data has a...')
+#1 /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php(1003): FPDF->_checkoutput()
+#2 /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php(113): FPDF->Output('I', 'Orden de servic...')
+#3 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/fpdf/fpdf.php on line 273
+[10-Dec-2025 02:58:40 UTC] PHP Fatal error:  Uncaught Error: Object of class PDOStatement could not be converted to string in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 112
+[10-Dec-2025 03:00:03 UTC] PHP Fatal error:  Uncaught Error: Object of class PDOStatement could not be converted to string in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 112
+[10-Dec-2025 03:07:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php:46
+Stack trace:
+#0 {main}
+  thrown in /home/vazgotravel/public_html/system/dev/reports/printserviceorder.php on line 46

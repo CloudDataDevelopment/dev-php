@@ -1,0 +1,155 @@
+<?php
+include 'funciones.php';
+
+csrf();
+if (isset($_POST['submit']) && !hash_equals($_SESSION['csrf'], $_POST['csrf'])) {
+  die();
+}
+
+$error = false;
+$config = include 'config/config.php';
+
+$response = curl_exec( $ch );
+
+try {
+  $dsn = 'mysql:host=' . $config['db']['host'] . ';dbname=' . $config['db']['name'];
+  $conexion = new PDO($dsn, $config['db']['user'], $config['db']['pass'], $config['db']['options']);
+
+  if (isset($_POST['token'], $_POST['id'])) {   
+    $nameqr = $_POST['nameqr'];
+    $token = $_POST['token'];
+    $id = $_POST['id'];
+    $consultaSQL = "SELECT * FROM USER";// WHERE token = '$token' "; //LIKE '$token' AND id_client = '$id' ";
+    //$consultaSQL = "SELECT * FROM results WHERE token = '. $_POST['token']' AND id ='.$_POST['id']' " ;
+  } else {   
+    $consultaSQL = "SELECT * FROM USER"; //prod
+  }
+
+  //hacemos update a la tabla para ingresar asistencia confirmada
+  if (isset($_GET['pwd'])) { 
+    $asistencia = "confirmada";
+    $pwd = $_GET['pwd'];
+    $consultaSQL = "UPDATE USER SET mesa = $asistencia WHERE id_client = $pwd ";
+    //$consultaSQL = "SELECT * FROM reclutamiento WHERE id_client = '$id' "; //LIKE '$token' AND id_client = '$id' ";
+    //$consultaSQL = "SELECT * FROM results WHERE token = '. $_POST['token']' AND id ='.$_POST['id']' " ;
+
+  } else {   
+    $consultaSQL = "SELECT * FROM user"; //prod
+  }
+
+/*
+  $nameqr = $_GET['nameqr'];
+  $token = $_GET['token'];
+  $id = $_GET['id'];
+
+
+  $asistencia = "confirmada";
+  $pwd = $_GET['pwd'];
+  $consultaSQL = "INSERT INTO reclutamiento SET mesa = '$asistencia' WHERE id_client = '$pwd' ";
+
+  $consultaSQL = "SELECT * FROM reclutamiento WHERE token = '$token'  "; //WHERE token LIKE '$token' AND id_client = '$id' ";
+
+*/
+  $consultaSQL = "SELECT * FROM USER";
+  //$token2 = $GET['token'];
+  $sentencia = $conexion->prepare($consultaSQL);
+  $sentencia->execute();
+
+  $results = $sentencia->fetchAll();
+
+} catch(PDOException $error) {
+  $error= $error->getMessage();
+}
+
+//$titulo = isset($_GET['nameqr']) ? 'Invitado Registrado (' . $_GET['nameqr'] .".pdf".')' : 'Cumpleaños Maricela';
+?>
+
+<?php include "templates/header.php"; ?>
+
+<?php
+if ($error) {
+  ?>
+  <div class="container mt-2">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="alert alert-danger" role="alert">
+          <?= $error ?>
+        </div>
+      </div>
+    </div>
+  </div>
+  <?php
+}
+?>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <!--<a href="crear.php"  class="btn btn-primary mt-4">Crear resultados</a>-->
+       <h2 class="mt-3">Lista de reservaciones - ACADANZ</h2>
+      <hr>
+      <form action="confirmar.php" method="post" class="form-inline">
+        <div class="form-group mr-3">
+          <input type="text" id="iduser" name="iduser" placeholder="ID user" class="form-control" require>
+        </div>
+        <input name="csrf" type="hidden" value="<?php echo escapar($_SESSION['csrf']); ?>">
+        <button type="submit" name="submit" class="btn btn-primary">Buscar</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <h2 class="mt-3"><?= $titulo ?></h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th></th>
+            <th>Teléfono</th>
+            <th>Status de pago</th>
+            <th>Actualizar</th>
+            <th>Eliminar</th>
+          </tr>
+        </thead>
+        <tbody>
+          <?php
+          if ($results && $sentencia->rowCount() > 0) {
+              foreach ($results as $fila) {              
+                if($archivos[$i] == false){
+              ?>
+              <tr>
+                <td><?php echo escapar($fila["id_user"]); ?></td>
+                <td><?php echo escapar($fila["name"]); ?></td>
+                <td><?php echo escapar($fila["lastname1"]); ?></td>
+                <td><?php echo escapar($fila["lastname2"]); ?></td>
+                <td><?php echo escapar($fila["phone"]); ?></td>
+                <?php echo '<td> <a class="btn btn-primary" href="pay_class.php?id=' . $fila[ 'id_user' ] . '" role="button"> Pagar</a></td>' ; ?>
+                <?php echo '<td> <a class="btn btn-primary" href="update_usr.php?id=' . $fila[ 'id_user' ] . '" role="button"> Actualizar</a></td>' ; ?>
+                <?php echo '<td> <a class="btn btn-danger" href="delete_usr.php?id=' . $fila[ 'id_user' ] . '" role="button"> Eliminar</a></td>' ; ?>
+              </tr>
+              <?php
+                }
+              }
+          }
+          else{
+            ?>
+              <tr>
+                <td><a>ID o Token invalidos</a></td>
+                <td><a>Resultados no encontrados</a></td>
+              </tr>
+              <?php
+          }
+          //}
+          ?>
+        <tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<?php include "templates/footer.php"; ?>

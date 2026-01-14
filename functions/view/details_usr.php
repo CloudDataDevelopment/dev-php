@@ -1,0 +1,189 @@
+<?php
+include "funciones.php";
+
+csrf();
+if (isset($_POST['submit']) && !hash_equals($_SESSION['csrf'], $_POST['csrf'])) {
+  die();
+}
+include "config.php";
+
+$error = false;
+$config = include "config.php";
+
+//$response = curl_exec( $ch );
+
+//try {
+  $dsn = 'mysql:host=' . $config['db']['host'] . ';dbname=' . $config['db']['name'];
+  $conexion = new PDO($dsn, $config['db']['user'], $config['db']['pass'], $config['db']['options']);
+
+ if (isset($_GET['id'])) {
+        //$id = $_POST['id'];
+    
+    $id = $_GET["id"];
+    $consultaSQL = "SELECT * FROM USER WHERE id_user='$id'";// WHERE token = '$token' "; //LIKE '$token' AND id_client = '$id' ";
+    //$consultaSQL = "SELECT * FROM results WHERE token = '. $_POST['token']' AND id ='.$_POST['id']' " ;
+
+  //$token2 = $GET['token'];
+    $sentencia = $conexion->prepare($consultaSQL);
+    $sentencia->execute();
+    $results = $sentencia->fetchAll();
+  }
+
+  else {   
+  $consultaSQL = "SELECT * FROM USER";
+  //$token2 = $GET['token'];
+  $sentencia = $conexion->prepare($consultaSQL);
+  $sentencia->execute();
+
+  $results = $sentencia->fetchAll();
+  }
+
+/*
+  $nameqr = $_GET['nameqr'];
+  $token = $_GET['token'];
+  $id = $_GET['id'];
+
+
+  $asistencia = "confirmada";
+  $pwd = $_GET['pwd'];
+  $consultaSQL = "INSERT INTO reclutamiento SET mesa = '$asistencia' WHERE id_client = '$pwd' ";
+
+  $consultaSQL = "SELECT * FROM reclutamiento WHERE token = '$token'  "; //WHERE token LIKE '$token' AND id_client = '$id' ";
+
+*/
+
+
+/*} catch(PDOException $error) {
+  $error= $error->getMessage();
+}*/
+
+$titulo = isset($_GET['id']) ? 'Usuario Registrado' : '';
+?>
+
+<?php include "templates/header.php"; ?>
+
+<?php
+if ($error) {
+  ?>
+  <div class="container mt-2">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="alert alert-danger" role="alert">
+          <?= $error ?>
+        </div>
+      </div>
+    </div>
+  </div>
+  <?php
+}
+?>
+   <section id="nosotros" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="">Sobre nosotros.</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              En Cloud Data Cancún, entendemos la importancia de la tecnología en la vida cotidiana y en los negocios. Por eso, nuestro equipo está comprometido a ofrecer soluciones personalizadas que faciliten su vida y potencien su negocio. Nos enorgullece proporcionar un soporte constante y de alta calidad, adaptándonos a las necesidades cambiantes de nuestros clientes y asegurando su total satisfacción.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-circle"></i> <span>Somos personal calificado.</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>La experiencia nos acompaña.</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>Estamos comprometidos con el servicio de alta calidad.</span></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <p>Gracias por confiar en Cloud Data Cancún. Estamos aquí para ayudarle a alcanzar sus metas tecnológicas con eficiencia y seguridad.</p>
+            <a href="#valores" class="read-more"><span>Nuestros valores</span><i class="bi bi-arrow-right"></i></a>
+            <div class="col-lg-6 d-flex ml-auto p-2" data-aos="fade-up" data-aos-delay="100">
+            
+              <img src="assets/img/logo-cdc-sin-fondo.png" height="180" alt="150">
+            </div>
+          </div>
+          </div>
+          
+
+      </div>
+
+    </section><!-- /About Section -->
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <!--<a href="crear.php"  class="btn btn-primary mt-4">Crear resultados</a>-->
+       <h2 class="mt-3">Lista de reservaciones - ACADANZ</h2>
+      <hr>
+      <form action="confirmar.php" method="post" class="form-inline">
+        <div class="form-group mr-3">
+          <input type="text" id="iduser" name="iduser" placeholder="ID user" class="form-control" require>
+        </div>
+        <input name="csrf" type="hidden" value="<?php echo escapar($_SESSION['csrf']); ?>">
+        <button type="submit" name="submit" class="btn btn-primary">Buscar</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <h2 class="mt-3"><?= $titulo ?></h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th></th>
+            <th></th>
+            <th>Teléfono</th>
+            <th></th>
+            <th></th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <?php
+          if ($results && $sentencia->rowCount() > 0) {
+              foreach ($results as $fila) {              
+                //if($archivos[$i] == false){
+              ?>
+              <tr>
+                <td><?php echo escapar($fila["id_user"]); ?></td>
+                <td><?php echo escapar($fila["name"]); ?></td>
+                <td><?php echo escapar($fila["lastname1"]); ?></td>
+                <td><?php echo escapar($fila["lastname2"]); ?></td>
+                <td><?php echo escapar($fila["phone"]); ?></td>
+                <?php echo '<td> <a class="btn btn-warning" href="schedule.php?id=' . $fila[ 'id_user' ] . '" role="button"> Horario actual</a></td>' ; ?>
+                <?php echo '<td> <a class="btn btn-warning" href="record_usr.php?id=' . $fila[ 'id_user' ] . '" role="button"> Historial de Horario</a></td>' ; ?>
+                <?php echo '<td> <a class="btn btn-primary" href="record_usr_payment.php?id=' . $fila[ 'id_user' ] . '" role="button">Pagos</a></td>' ; ?>
+                <?php echo '<td> <a class="btn btn-info" href="update_usr.php?id=' . $fila[ 'id_user' ] . '" role="button"> Actualizar Datos</a></td>' ; ?>
+                <?php echo '<td> <a class="btn btn-danger" href="../functions/delete_usr.php?id=' . $fila[ 'id_user' ] . '" role="button"> Eliminar alumno</a></td>' ; ?>
+              </tr>
+              <?php
+                //}
+              }
+          }
+          else{
+            ?>
+              <tr>
+                <td><a>ID o Token invalidos</a></td>
+                <td><a>Resultados no encontrados</a></td>
+              </tr>
+              <?php
+          }
+          //}
+          ?>
+        <tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<?php include "templates/footer.php"; ?>
